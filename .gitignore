@@ -1,0 +1,13 @@
+## Файлы с заданиями и отчётами
+*.txt
+*.pdf
+*.doc
+*.docx
+
+*.sln
+Debug/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+packages/
+.vs/
